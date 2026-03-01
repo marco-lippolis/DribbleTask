@@ -3,7 +3,7 @@ export default function Sidebar() {
         <>
             <div className="h-75 d-flex flex-column">
                 <div>
-                    <button className="sidebarSlot btn active mb-3"><i className="fs-5 bi bi-house-fill"></i></button>
+                    <button className="sidebarSlot btn mb-3 active"><i className="fs-5 bi bi-house-fill"></i></button>
                 </div>
                 <div>
                     <button className="sidebarSlot btn mb-3"><i className="fs-5 bi bi-bar-chart-fill"></i></button>

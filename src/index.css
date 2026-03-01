@@ -58,7 +58,10 @@ body {
 }
 
 .btn.active, .btn:active {
-  background-color: #ff5722 !important; border-color: #ff5722 !important; color: white !important;
+  background-color: #FFD844 !important; border-color: #FFD844 !important; color: #212529 !important;
+}
+.btn:hover {
+  background-color: #FFF7C8
 }
 
 .card {
